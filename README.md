@@ -12,7 +12,7 @@ Local Lens is a community-verified travel companion that:
 - Alerts travelers about closing deadlines, crowd levels, and local rules.
 
 ## How to Run / Demo
-- **Interactive Prototype:** [Paste your Figma Make link here]
+- **Interactive Prototype:** https://www.figma.com/make/rXyBivQgeh52uqTXlyAHcR/Local-Travel-App?t=1GqbkkfjCPPo7Yv9-1
 - **Core Logic:** See `price_checker.py` for the anomaly detection logic that flags inflated tourist quotes.
 
 ## Tech Stack
