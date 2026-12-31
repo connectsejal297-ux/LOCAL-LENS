@@ -31,7 +31,7 @@ Local Lens is a community-verified travel companion that:
 - **Interactive Prototype (Figma Make):** [Local-Lens Interactive App](https://www.figma.com/make/rXyBivQgeh52uqTXlyAHcR/Local-Travel-App?t=1GqbkkfjCPPo7Yv9-1)
 - **Core Logic:** See `price_checker.py` for the anomaly detection logic that flags inflated tourist quotes.
 - **Source Code Repository:** [LOCAL-LENS on GitHub](https://github.com/connectsejal297-ux/LOCAL-LENS)
--  
+-  - **Demo Video (17s Walkthrough):** [Watch Local-Lens Demo](https://github.com/connectsejal297-ux/LOCAL-LENS/blob/main/Recording%202026-12-31%20203328.mp4)
 
 ---
 
